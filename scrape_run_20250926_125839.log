@@ -1,0 +1,15 @@
+2025-09-26 12:58:39,403 | INFO | === START SCRAPE (manual-captcha version) ===
+2025-09-26 12:58:39,403 | DEBUG | Using proactor: IocpProactor
+2025-09-26 12:59:02,357 | INFO | Loaded start page
+2025-09-26 12:59:02,363 | INFO | PAGE TITLE: Online Document Search.......Department of Registration and Stamps
+2025-09-26 12:59:02,393 | INFO | H1 count: 0 | links: 11
+2025-09-26 12:59:02,515 | INFO | Selected district 30
+2025-09-26 12:59:09,208 | INFO | Saved captcha image to captcha_20250926_125839.png
+2025-09-26 12:59:34,691 | INFO | Filled captcha input
+2025-09-26 12:59:34,878 | INFO | Clicked search button
+2025-09-26 12:59:36,301 | INFO | Wrote HTML snapshot to page_snapshot_20250926_125839.html
+2025-09-26 12:59:36,591 | INFO | Relaxed HTML scan found 1 candidate digit-strings (saved to html_digit_candidates.txt)
+2025-09-26 12:59:36,600 | INFO | Scanned panel #UpMain (len=573), found so far: 0 phones
+2025-09-26 12:59:36,607 | INFO | Scanned panel body (len=1783), found so far: 0 phones
+2025-09-26 12:59:36,978 | INFO | No phone numbers found after search. Check html snapshot and html_digit_candidates.txt for clues.
+2025-09-26 12:59:36,978 | INFO | === END SCRAPE ===

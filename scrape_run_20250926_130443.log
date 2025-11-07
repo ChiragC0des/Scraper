@@ -1,0 +1,16 @@
+2025-09-26 13:04:43,811 | INFO | === START SCRAPE v2 ===
+2025-09-26 13:04:43,811 | DEBUG | Using proactor: IocpProactor
+2025-09-26 13:05:04,625 | INFO | Loaded start page: Online Document Search.......Department of Registration and Stamps
+2025-09-26 13:05:04,698 | INFO | Set district to 30
+2025-09-26 13:05:04,727 | DEBUG | Overlay/popup removal attempted
+2025-09-26 13:05:12,137 | INFO | Captcha written to captcha_20250926_130443.png
+2025-09-26 13:05:49,619 | DEBUG | Overlay/popup removal attempted
+2025-09-26 13:05:49,695 | INFO | Clicked search button
+2025-09-26 13:05:50,915 | INFO | Snapshot saved to page_snapshot_20250926_130443.html
+2025-09-26 13:05:50,922 | DEBUG | Overlay/popup removal attempted
+2025-09-26 13:05:51,186 | INFO | Found 0 candidate detail links
+2025-09-26 13:05:51,322 | INFO | After JS fallback, 0 links
+2025-09-26 13:05:51,333 | DEBUG | Scanning 6 tables for key/value pairs
+2025-09-26 13:05:51,595 | INFO | WROTE main-page fallback row
+2025-09-26 13:05:51,954 | INFO | === DONE ===
+2025-09-26 13:05:51,954 | INFO | Results: C:\Users\cppoo\Documents\Python\Scraper\results_district30.csv
